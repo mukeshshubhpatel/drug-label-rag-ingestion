@@ -1,5 +1,13 @@
 # Drug-Label RAG Ingestion (Pinecone)
 
+## Summary
+
+**The problem:** LLMs answering medication questions can be confidently wrong. Grounding their answers in official drug labels makes them safer and lets them cite sources.
+
+**What this project does:** It reads FDA drug-label PDFs, splits them into overlapping passages and stores them in a Pinecone vector database. A chatbot can then retrieve the exact label text relevant to a question before answering (retrieval-augmented generation, or RAG).
+
+**Built with:** Python, PyMuPDF, Pinecone (integrated `llama-text-embed-v2` embeddings).
+
 Builds the drug-information knowledge base behind the
 [T2DM medication-safety screening tool](https://github.com/mukeshshubhpatel/t2dm-medication-safety-screening).
 It reads FDA drug-label PDFs for diabetes and related medications, splits them into
